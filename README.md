@@ -5,7 +5,7 @@
 A type-safe Nut Sort puzzle built with **React 18**, **Vite** and **TypeScript** — sort coloured nuts onto bolts in as few moves
 as you can. Every nut kind is told apart by its **width and the notches on its top edge**, so the game is fully playable
 without colour. **20 fixed levels**, the same for every player, each with a **proven minimum (par)** found by an exact A\* solver.
-Runs on its own **and** as one of the fifteen games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** —
+Runs on its own **and** as one of the eighteen games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** —
 play it at [dulzoltan.hu/arcade/#/play/nutsort](https://dulzoltan.hu/arcade/#/play/nutsort).
 
 [![CI](https://github.com/ZoliQua/Nut-Sort-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Nut-Sort-Game/actions/workflows/ci.yml)
@@ -56,6 +56,9 @@ Every game is a standalone repo that also plugs into the portal. They share one 
 | ♠️ Solitaire | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Cards |
 | 🎴 Ulti | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Cards |
 | 🂡 Snapszer | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Cards |
+| ♟️ Checkers | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Strategy |
+| 🔳 Sudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logic |
+| 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logic |
 
 ## ✨ Features
 

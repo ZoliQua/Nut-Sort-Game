@@ -5,7 +5,7 @@
 Ein typsicheres Nut-Sort-Puzzle mit **React 18**, **Vite** und **TypeScript** – sortiere bunte Muttern mit möglichst wenigen Zügen auf Schrauben.
 Jede Mutternsorte erkennst du an ihrer **Breite und den Kerben an der Oberkante**, das Spiel ist also komplett ohne Farben spielbar.
 **20 feste Level**, für alle Spieler gleich, jedes mit einem **bewiesenen Minimum (Par)**, gefunden von einem exakten A\*-Löser.
-Läuft allein **und** als eines der fünfzehn Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** –
+Läuft allein **und** als eines der achtzehn Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** –
 spiele es auf [dulzoltan.hu/arcade/#/play/nutsort](https://dulzoltan.hu/arcade/#/play/nutsort).
 
 [![CI](https://github.com/ZoliQua/Nut-Sort-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Nut-Sort-Game/actions/workflows/ci.yml)
@@ -56,6 +56,9 @@ Jedes Spiel ist ein eigenständiges Repo, das sich auch ins Portal einklinkt. Al
 | ♠️ Solitaire | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Karten |
 | 🎴 Ulti | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Karten |
 | 🂡 Snapszer | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Karten |
+| ♟️ Dame | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Strategie |
+| 🔳 Sudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logik |
+| 🖼️ Nonogramm | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logik |
 
 ## ✨ Funktionen
 

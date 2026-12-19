@@ -5,7 +5,7 @@
 Típusbiztos Nut Sort (csavaranya-rendező) logikai játék **React 18**, **Vite** és **TypeScript** alapokon – rendezd a színes csavaranyákat csavarokra minél kevesebb lépésből.
 Minden anyafajtát a **szélessége és a felső élén lévő bevágások** különböztetnek meg, így a játék színek nélkül is teljesen játszható.
 **20 fix szint**, mindenkinek ugyanaz, mindegyikhez **bizonyított minimum (par)** tartozik, amelyet egy pontos A\*-megoldó talált meg.
-Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizenöt játékának egyikeként is –
+Önállóan fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizennyolc játékának egyikeként is –
 játssz vele itt: [dulzoltan.hu/arcade/#/play/nutsort](https://dulzoltan.hu/arcade/#/play/nutsort).
 
 [![CI](https://github.com/ZoliQua/Nut-Sort-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Nut-Sort-Game/actions/workflows/ci.yml)
@@ -56,6 +56,9 @@ Minden játék önálló repó, amely a portálba is becsatlakozik. Egy dizájnr
 | ♠️ Solitaire | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Kártya |
 | 🎴 Ulti | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Kártya |
 | 🂡 Snapszer | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Kártya |
+| ♟️ Dáma | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Stratégia |
+| 🔳 Szudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logikai |
+| 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logikai |
 
 ## ✨ Funkciók
 
